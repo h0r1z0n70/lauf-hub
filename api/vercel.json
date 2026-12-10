@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/murder-mystery-2",
+      "destination": "https://raw.githubusercontent.com/h0r1z0n70/lauf-hub/main/murder-mystery-2.lua" }
+  ]
+}
